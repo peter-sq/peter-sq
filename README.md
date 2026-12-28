@@ -66,12 +66,14 @@ More projects and details:
 🌐 [Portfolio](https://awepeter.netlify.app/)
 
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="./profile/stats.svg" />
-  <img height="180em" src="./profile/top-langs.svg" />
+  <img src="https://raw.githubusercontent.com/peter-sq/peter-sq/main/profile/stats.svg" height="180" alt="GitHub Statistics" />
+  <img src="https://raw.githubusercontent.com/peter-sq/peter-sq/main/profile/top-langs.svg" height="180" alt="Top Languages" />
 </p>
+
 
 ## 🤝 Let's Connect
 
