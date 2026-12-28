@@ -25,17 +25,5 @@ PostgreSQL, MySQL, Redis
 **Cloud & Tools**
 AWS, Docker, Cloudflare, Git, GitHub
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/peter-sq/peter-sq/main/profile/stats.svg" height="180" alt="GitHub Statistics" />
-  <img src="https://raw.githubusercontent.com/peter-sq/peter-sq/main/profile/top-langs.svg" height="180" alt="Top Languages" />
-</p>
-
-
-## 🤝 Let's Connect
-
-- LinkedIn: https://www.linkedin.com/in/peter-awe-724936178
-- Portfolio: https://awepeter.netlify.app
-- GitHub: https://github.com/peter-sq
 
