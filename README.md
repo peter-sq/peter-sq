@@ -25,48 +25,6 @@ PostgreSQL, MySQL, Redis
 **Cloud & Tools**
 AWS, Docker, Cloudflare, Git, GitHub
 
-
-## 🚀 Featured Projects
-
-### 🖨️ Preentah
-Multi-tenant print-on-demand platform featuring real-time order dispatch, asynchronous job processing, payment infrastructure and automated business payouts.
-
-`NestJS` `Fastify` `PostgreSQL` `Redis` `BullMQ` `Cloudflare R2` `Paystack`
-
-[Live Platform](https://print-preentah.vercel.app/)
-
-### 🏢 SmallSmall
-E-commerce, real estate and BNPL financing platform serving 100,000+ users, 100+ vendors and supporting ₦100M+ in transaction volume.
-
-`Node.js` `React` `Paystack` `Mono` `Dojah` `Open Banking`
-
-### 🏥 MyMedicalBank
-Multi-sided healthcare platform supporting telemedicine, clinic visits, home care, carer wallets and electronic booking workflows.
-
-`PHP` `React` `MySQL` `GitHub Actions`
-
-### 🌍 MedBridge Afrik
-Healthcare platform with real-time messaging, WebRTC video communication and SMS notification integrations.
-
-`Node.js` `Next.js` `PostgreSQL` `Socket.IO` `WebRTC` `Twilio`
-
-### 🤝 T&B TradeBridge
-Trade and commerce platform with real-time messaging, live video communication and multi-provider payment integrations.
-
-`NestJS` `Next.js` `PostgreSQL` `Socket.IO` `LiveKit` `Stripe`
-
-### 🏘️ JHills Estates
-Real estate platform with cloud media storage, automated deployments and production infrastructure.
-
-`AWS S3` `DigitalOcean` `Nginx` `PM2` `GitHub Actions`
-
----
-
-More projects and details:
-🌐 [Portfolio](https://awepeter.netlify.app/)
-
-
-
 ## 📊 GitHub Statistics
 
 <p align="center">
