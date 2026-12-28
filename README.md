@@ -25,21 +25,57 @@ PostgreSQL, MySQL, Redis
 **Cloud & Tools**
 AWS, Docker, Cloudflare, Git, GitHub
 
+
 ## 🚀 Featured Projects
 
-- [Project One](YOUR_PROJECT_URL) - Brief project description.
-- [Project Two](YOUR_PROJECT_URL) - Brief project description.
-- [Project Three](YOUR_PROJECT_URL) - Brief project description.
+### 🖨️ Preentah
+Multi-tenant print-on-demand platform featuring real-time order dispatch, asynchronous job processing, payment infrastructure and automated business payouts.
+
+`NestJS` `Fastify` `PostgreSQL` `Redis` `BullMQ` `Cloudflare R2` `Paystack`
+
+[Live Platform](https://print-preentah.vercel.app/)
+
+### 🏢 SmallSmall
+E-commerce, real estate and BNPL financing platform serving 100,000+ users, 100+ vendors and supporting ₦100M+ in transaction volume.
+
+`Node.js` `React` `Paystack` `Mono` `Dojah` `Open Banking`
+
+### 🏥 MyMedicalBank
+Multi-sided healthcare platform supporting telemedicine, clinic visits, home care, carer wallets and electronic booking workflows.
+
+`PHP` `React` `MySQL` `GitHub Actions`
+
+### 🌍 MedBridge Afrik
+Healthcare platform with real-time messaging, WebRTC video communication and SMS notification integrations.
+
+`Node.js` `Next.js` `PostgreSQL` `Socket.IO` `WebRTC` `Twilio`
+
+### 🤝 T&B TradeBridge
+Trade and commerce platform with real-time messaging, live video communication and multi-provider payment integrations.
+
+`NestJS` `Next.js` `PostgreSQL` `Socket.IO` `LiveKit` `Stripe`
+
+### 🏘️ JHills Estates
+Real estate platform with cloud media storage, automated deployments and production infrastructure.
+
+`AWS S3` `DigitalOcean` `Nginx` `PM2` `GitHub Actions`
+
+---
+
+More projects and details:
+🌐 [Portfolio](https://awepeter.netlify.app/)
+
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=peter-sq&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=peter-sq&layout=compact&theme=github_dark)
+<p align="center">
+  <img height="180em" src="./profile/stats.svg" />
+  <img height="180em" src="./profile/top-langs.svg" />
+</p>
 
 ## 🤝 Let's Connect
 
-- LinkedIn: YOUR_LINKEDIN_URL
+- LinkedIn: https://www.linkedin.com/in/peter-awe-724936178
 - Portfolio: https://awepeter.netlify.app
 - GitHub: https://github.com/peter-sq
 
